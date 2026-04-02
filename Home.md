@@ -1,2 +1,29 @@
-# Welcome to the DAR-GNAWA wiki
-DAR GNAWA propose à Marseille un projet culturel où la musique Gnawa se transmet et se partage. Concerts, ateliers et stages rassemblent tous les publics, favorisent l’inclusion et soutiennent artistes émergents, faisant vibrer un patrimoine UNESCO unique.
+# 🎵 DAR-GNAWA
+
+## 🌍 Présentation
+DAR-GNAWA est un projet culturel basé à Marseille dédié à la promotion et à la transmission de la musique Gnawa.
+
+À travers des concerts, ateliers et stages, le projet favorise :
+- l’inclusion sociale  
+- le partage culturel  
+- le soutien aux artistes émergents  
+
+---
+
+## 🎯 Objectifs
+- Préserver et transmettre le patrimoine Gnawa  
+- Créer des espaces de rencontre et d’échange  
+- Encourager la créativité artistique  
+
+---
+
+## 📚 Navigation
+- [Installation](installation)
+- [Utilisation](utilisation)
+- [Équipe](equipe)
+- [Événements](evenements)
+
+---
+
+## 📩 Contact
+Pour toute information : assodargnawa@gmail.com
