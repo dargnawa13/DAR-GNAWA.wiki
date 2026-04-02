@@ -1,5 +1,5 @@
 # 🎵 DAR-GNAWA
-
+![Dar gnawa](https://github.com/user-attachments/assets/8dc86263-1c00-4b2e-aa71-334968158b19)
 ## 🌍 Présentation
 DAR-GNAWA est un projet culturel basé à Marseille dédié à la promotion et à la transmission de la musique Gnawa.
 
@@ -20,6 +20,8 @@ DAR-GNAWA est un projet culturel basé à Marseille dédié à la promotion et �
 ## 📚 Navigation
 - [Installation](installation)
 - [Utilisation](utilisation)
+
+
 - [Équipe](equipe)
 - [Événements](evenements)
 
